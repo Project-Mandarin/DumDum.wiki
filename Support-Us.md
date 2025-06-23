@@ -1,4 +1,4 @@
-Support our development and future upgrades. We are open to crypto donations:
+Support our development and future updates. We are open to crypto donations:
 
 |                                                                                                                                      | Network | Wallet Address                               |
 |--------------------------------------------------------------------------------------------------------------------------------------|---------|----------------------------------------------|
